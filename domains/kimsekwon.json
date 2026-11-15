@@ -4,6 +4,9 @@
     "email": "kimsekwon1995@gmail.com"
   },
   "records": {
-    "NS": ["alaric.ns.cloudflare.com", "poppy.ns.cloudflare.com"]
+    "NS": [
+      "alaric.ns.cloudflare.com",
+      "poppy.ns.cloudflare.com"
+    ]
   }
 }
